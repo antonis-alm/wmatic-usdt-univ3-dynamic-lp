@@ -1,0 +1,37 @@
+{
+  "chain": "polygon",
+  "protocol": "uniswap_v3",
+  "pool": "WMATIC/USDT/500",
+  "base_token": "WMATIC",
+  "quote_token": "USDT",
+  "fee_tier": 500,
+  "range_width_pct": "0.20",
+  "portfolio_pct": "0.80",
+  "max_position_usd": 15,
+  "min_position_usd": 5,
+  "max_exposure_pct": "1.00",
+  "rebalance_tolerance_pct": "0.50",
+  "stop_loss_pct": "-0.15",
+  "take_profit_pcts": [
+    "0.20",
+    "0.50"
+  ],
+  "time_horizon_hours": "168",
+  "max_slippage_bps": "50",
+  "force_action": "",
+  "force_position_id": null,
+  "force_swap_direction": "usdt_to_wmatic",
+  "token_funding": [
+    {
+      "symbol": "USDT",
+      "address": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+      "amount": "15",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "MATIC": 1000,
+    "WMATIC": 500,
+    "USDT": 50000
+  }
+}
